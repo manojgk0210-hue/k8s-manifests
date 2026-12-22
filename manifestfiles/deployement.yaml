@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: manojgk1089/backend-money-bank:v1.2
+          image: manojgk1089/backend-money-bank:17
           imagePullPolicy: IfNotPresent
 
           ports:
